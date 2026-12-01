@@ -1,6 +1,17 @@
 {
   "games": [
     {
+      "id": "turnarrow",
+      "title": "Turn Arrow",
+      "description": "arrow game",
+      "url": "https://thesalt0818.github.io/turnarrow/",
+      "version": "20261012",
+      "orientation": "sensor",
+      "thumbnail": "https://thesalt0818.github.io/saltplay-web/gameicon/turnarrow_icon_long.png",
+      "accent": "#FF2D5C",
+      "tags": ["hot", "puzzle", "casual"]
+    },
+    {
       "id": "traintrail",
       "title": "Train Trail",
       "description": "train trail game",
